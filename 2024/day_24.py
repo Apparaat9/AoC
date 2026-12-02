@@ -47,6 +47,19 @@ def run_code(n, ins):
     ans = int(''.join(binary),2)
     return bool(n+n==ans)
 
+# jsq XOR vcj -> shh        jsq AND vcj -> z21
+# npin = npin.replace('jsq XOR vcj -> shh', 'jsq XOR vcj -> z21')
+# npin = npin.replace('jsq AND vcj -> z21', 'jsq AND vcj -> shh')
+# # y26 AND x26 -> vgs        y26 XOR x26 -> dtk 
+# npin = npin.replace('y26 AND x26 -> vgs', 'y26 AND x26 -> dtk')
+# npin = npin.replace('y26 XOR x26 -> dtk', 'y26 XOR x26 -> vgs') 
+# # mtw OR fdv -> z33         vkp XOR jqp -> dqr
+# npin = npin.replace('mtw OR fdv -> z33', 'mtw OR fdv -> dqr')
+# npin = npin.replace('vkp XOR jqp -> dqr', 'vkp XOR jqp -> z33') 
+# # x39 AND y39 -> z39        gqn XOR sjq -> pfw
+# npin = npin.replace('x39 AND y39 -> z39', 'x39 AND y39 -> pfw')
+# npin = npin.replace('gqn XOR sjq -> pfw', 'gqn XOR sjq -> z39')
+
 zs = get_variables('z')
 for idx, i in enumerate((2**p for p in range(0, 44))):
     if not run_code(i, npin):
